@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe6ff"/><stop offset="0.22" stop-color="#5ab0ff"/><stop offset="0.5" stop-color="#1c83ff"/><stop offset="0.78" stop-color="#0a5be6"/><stop offset="1" stop-color="#0540c4"/></linearGradient></defs>
-<rect width="1024" height="1024" fill="#070c14"/>
-<g transform="translate(63.25,43.25) scale(.25)">
-<path d="M1500 330 L2560 700 V1800 C2560 2650 2080 3150 1500 3420 C920 3150 440 2650 440 1800 V700 Z" fill="none" stroke="#f2f5f9" stroke-width="190" stroke-linejoin="round"/>
-<path transform="translate(150,120)" fill="url(#g)" stroke="#070c14" stroke-width="130" style="paint-order:stroke" d="M1887.5 3001.84c89.26,-21.32 1121.89,-1008.01 1200.32,-1202.11 -341.3,-9.81 -578.46,-18.38 -578.46,-18.4 12.02,0 482.43,-954.07 555.72,-1054.44 -163.51,-22.16 -716.49,176.2 -858.69,236.59 -833.92,353.85 -1268.78,788.82 -1895.65,1392.23 561.41,-74.42 1516.28,-133.18 1576.76,646.14zm621.71 -1220.29c-48.38,52.18 -445.45,887.99 -519.9,1044.2 469.83,-975.48 -1121.19,-714.62 -1619.01,-483.32 -1.12,0.47 -2.06,0.92 -3.33,0.94 629.9,-358.34 1312.81,-600.72 2142.24,-562.05l0 0.23z"/>
-</g></svg>
